@@ -1,6 +1,6 @@
 ---
 name: readme
-description: Write and check a README that a first-time user can actually follow: title, description, install, runnable usage, license, and links that work. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when a repo has no README, when the README is out of date, or before publishing a release.
+description: "Write and check a README that a first-time user can actually follow: title, description, install, runnable usage, license, and links that work. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when a repo has no README, when the README is out of date, or before publishing a release."
 ---
 
 # README
