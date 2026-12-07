@@ -63,6 +63,9 @@ issues — and every one of them was fixable in the README itself.
 
 ## Development
 
+Tests need pytest (`pip install pytest`); `python -m unittest` finds
+0 tests because the suite is plain test functions, not unittest.TestCase classes.
+
 ```bash
 python -m pytest          # 14 tests
 ```
